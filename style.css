@@ -1387,3 +1387,32 @@ body{
     background-color: rgba(0, 0, 0, 0.35) !important;
     background-blend-mode: multiply !important;
 }
+/* FINAL HOMEPAGE TEXT FIX */
+
+.hero-text {
+    position: relative;
+    z-index: 10;
+    text-align: center;
+}
+
+.hero-text h1 {
+    color: #ffb300 !important;
+    font-size: 60px;
+    font-weight: 900;
+    text-shadow: 2px 2px 6px black;
+}
+
+.hero-text h3 {
+    color: white !important;
+    font-size: 30px;
+    font-weight: 800;
+    text-shadow: 2px 2px 6px black;
+}
+
+.hero-text p {
+    color: white !important;
+    font-size: 19px;
+    font-weight: 600;
+    line-height: 1.8;
+    text-shadow: 2px 2px 6px black;
+}
