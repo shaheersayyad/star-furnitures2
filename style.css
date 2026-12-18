@@ -1416,3 +1416,83 @@ body{
     line-height: 1.8;
     text-shadow: 2px 2px 6px black;
 }
+/* ===== STAR FURNITURES HOMEPAGE TEXT FIX ===== */
+
+/* Keep original factory background */
+.hero {
+    background-image: url("./hero-bg.jpeg") !important;
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+
+    background-color: transparent !important;
+    background-blend-mode: normal !important;
+
+    position: relative;
+}
+
+/* Hero content */
+.hero-container {
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main text area */
+.hero-text {
+    position: relative;
+    z-index: 10;
+    width: 100%;
+    max-width: 900px;
+    text-align: center;
+    color: white;
+}
+
+/* Main heading */
+.hero-text h1 {
+    color: #ffb300 !important;
+    font-size: 60px;
+    font-weight: 900;
+    text-shadow: 2px 2px 6px black;
+}
+
+/* Subtitle */
+.hero-text h3 {
+    color: white !important;
+    font-size: 30px;
+    font-weight: 800;
+    text-shadow: 2px 2px 6px black;
+}
+
+/* Description */
+.hero-text p {
+    color: white !important;
+    font-size: 19px;
+    font-weight: 600;
+    line-height: 1.8;
+    text-shadow: 2px 2px 6px black;
+}
+
+/* Buttons */
+.hero-text .buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* Mobile screen */
+@media(max-width: 768px) {
+
+    .hero-text h1 {
+        font-size: 38px;
+    }
+
+    .hero-text h3 {
+        font-size: 23px;
+    }
+
+    .hero-text p {
+        font-size: 16px;
+    }
+}
